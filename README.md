@@ -26,7 +26,7 @@ You can also open index.html directly to browse the local files.
 
 I’ve brought together concise summaries of my coursework, selected scripts and model outputs, and retrospective reflections. Full essays, reports and presentation transcripts are not included in this public portfolio. I retain the complete assignments privately. The coursework results come from the original experiments; moving them to this site does not represent a new run. Each module page explains what I have available and where there are gaps.
 
-Intelligent Agents is my current module. The December 2026 update includes a team pilot comparison, my proposed verifier and its limitations, Unit 8 constituency trees, feedback themes and a plan for comparing search strategies. Individual project results are pending. The interactive overview on the homepage simplifies the two telescope readings. Both full trees are also available without JavaScript.
+Intelligent Agents is my current module. The [module page](module-agents.html) covers the Unit 6 agent dialogue, Unit 8 constituency trees, Unit 10 speech recognition exercise, team pilot, verifier checks and three formative case studies. The first discussion summary draws on my forum contributions. The other two topics have separate study notes. The [development plan](development.html#agents) links the skills matrix to the evidence. Individual project results are pending. The interactive overview on the homepage simplifies the two telescope readings. Both full trees are also available without JavaScript.
 
 These projects use synthetic scenarios and datasets to explore ideas beyond my assessed coursework. The demos, source code, validation tests and method notes are available for each project.
 
