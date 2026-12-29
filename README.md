@@ -60,9 +60,10 @@ The original Python script is unchanged. The eight follow-up checks include know
 
 ## Design and typography
 
-The illustrated cover and module pages use original parametric surface drawings.
-The canvas renderer in plates.js draws the four studies locally. The cover arrows
-cycle through them without autoplay. No remote font or graphics service is needed.
+The cover cycles through four locally hosted WebP illustrations inspired by
+the language, computing, data analysis and navigation exercises. The arrows
+are enabled by plates.js. The first figure and all module illustrations are
+visible without JavaScript.
 
 Archivo (The Archivo Project Authors) and IBM Plex Mono (IBM) are distributed
 locally as WOFF2 files under the SIL Open Font License 1.1. See

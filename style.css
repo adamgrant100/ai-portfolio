@@ -41,7 +41,7 @@ svg.go{display:inline-block;width:.96em;height:.96em;vertical-align:-.08em;flex:
 .site-footer p{font-size:13px;line-height:1.4}
 .site-footer nav{gap:22px;margin-left:auto;flex-wrap:wrap;font-size:14px}
 .site-footer .mark{color:var(--rust)}
-/* Cover and mathematical plates */
+/* Cover and coursework illustrations */
 .cover{display:grid;grid-template-columns:51% 49%;align-items:center;padding:clamp(35px,3.6vw,62px) 0 clamp(38px,3.55vw,62px)}
 .cover-text{position:relative;z-index:1;padding-bottom:2%}
 .kicker{letter-spacing:.055em;font-size:clamp(11px,.92vw,14px)}
@@ -53,13 +53,14 @@ svg.go{display:inline-block;width:.96em;height:.96em;vertical-align:-.08em;flex:
 .current-link .go{color:var(--rust);width:19px;height:19px}
 .current-link:hover{border-color:var(--accent)}
 .plate{position:relative;margin:0;min-width:0}
-.print{position:relative;isolation:isolate}
-.print:before{content:"";position:absolute;z-index:-1;width:55%;aspect-ratio:1;background:var(--accent);border-radius:50%;right:4%;top:3%}
-.print canvas{width:100%;display:block;aspect-ratio:64/49}
-.cover .print{width:102%;margin-left:0}
+.print{aspect-ratio:64/49;display:grid;place-items:center}
+.print img{display:block;object-fit:contain;width:100%;height:100%;min-height:0}
+.print img[hidden]{display:none}
+.cover .print{width:92%;margin-left:auto}
 .cover .plate figcaption{justify-content:space-between;margin:8px 2% 0 10%}
-.plate-label{font-size:11px;letter-spacing:.07em;white-space:pre}
-.plate figcaption div{gap:2px}
+.plate-label{font-size:11px;letter-spacing:.07em;white-space:normal}
+.plate figcaption div{gap:2px;flex:none}
+.plate figcaption{gap:12px}
 .plate button{color:var(--ink);border:0;border-bottom:1px solid var(--ink);background:none;padding:10px 12px}
 .plate button svg{width:23px;height:17px}
 .plate button[data-step="-1"] svg{transform:rotate(180deg)}
@@ -228,7 +229,8 @@ summary::marker{color:var(--rust)}
  .cover h1{font-size:17.45vw;line-height:.925;margin-block:.27em .31em}
  .cover .intro{font-size:17px;max-width:33em}
  .cover .plate{max-width:420px;margin:19px auto 0}
- .cover .print{width:100%}
+ .cover .print{width:94%;margin:auto}
+ .plate-label{font-size:10px;letter-spacing:.025em}
  .cover .plate figcaption{margin:2px 0 0}
  .plate button{padding:11px 10px}
  .index-label{padding:20px 0;align-items:start;gap:15px}
