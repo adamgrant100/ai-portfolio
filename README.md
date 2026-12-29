@@ -26,7 +26,7 @@ You can also open index.html directly to browse the local files.
 
 I’ve brought together concise summaries of my coursework, selected scripts and model outputs, and retrospective reflections. Full essays, reports and presentation transcripts are not included in this public portfolio. I retain the complete assignments privately. The coursework results come from the original experiments; moving them to this site does not represent a new run. Each module page explains what I have available and where there are gaps.
 
-Intelligent Agents is my current module. I’ll add my work and reflection as I progress through it.
+Intelligent Agents is my current module. The December 2026 update includes a team pilot comparison, my proposed verifier and its limitations, Unit 8 constituency trees, feedback themes and a plan for comparing search strategies. Individual project results are pending. The interactive overview on the homepage simplifies the two telescope readings. Both full trees are also available without JavaScript.
 
 These projects use synthetic scenarios and datasets to explore ideas beyond my assessed coursework. The demos, source code, validation tests and method notes are available for each project.
 
@@ -44,12 +44,16 @@ The three projects run entirely in the browser with no external libraries. I’v
 
 I’ve also included always-visible, scrollable source windows for my Python and R coursework and the JavaScript behind each independent demo. The syntax-coloured previews reproduce the source files exactly. Recorded R and WEKA results appear in separate output windows. The colours are included in the page, so viewing the code needs no additional JavaScript or external service.
 
-Re-run the pure-logic checks with Node.js from this directory:
+Re-run the name checks with Python 3 and the independent project checks with Node.js from this directory:
 
 ```sh
+python3 evidence-computing-checks.py
 node project-agents.test.cjs
 node project-data.test.cjs
 node project-threshold.test.cjs
 ```
 
 Agent tests compare A* with breadth-first search across 250 seeded worlds and verify fixed scenarios and route validity. Data tests cover CSV quoting and line endings, schema checks, issue counts, duplicates and name candidates. Threshold tests cover boundary equality, undefined metrics, cost arithmetic and every integer threshold from 0 to 100.
+
+
+The original Python script is unchanged. The eight follow-up checks include known limitations. The additional WEKA error breakdown and ANOVA effect size are calculations from recorded outputs. The 250-grid navigation comparison uses the fixed seed in the test script.

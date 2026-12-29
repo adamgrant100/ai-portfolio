@@ -32,11 +32,16 @@ assert.equal(lab.astar(lab.scenario('unreachable')).expanded.length, 50);
 assert.deepEqual(lab.greedy(lab.scenario('open')).path, [41,42,43,44,45,46,47,48]);
 check({size: 1, start: 0, goal: 0, walls: new Set()});
 assert.throws(() => lab.astar({size: 10, start: 0, goal: 99, walls: new Set([0])}), /Invalid/);
+let reachable = 0, greedySuccess = 0, coincident = 0;
 let seed = 98651;
 const random = () => { seed = (1664525 * seed + 1013904223) >>> 0; return seed / 4294967296; };
 for (let trial = 0; trial < 250; trial++) {
   const world = {size: 10, start: Math.floor(random()*100), goal: Math.floor(random()*100), walls: new Set()};
   for (let i = 0; i < 100; i++) if (i !== world.start && i !== world.goal && random() < .33) world.walls.add(i);
   check(world);
+  if (world.start === world.goal) coincident++;
+  if (bfs(world) !== null) reachable++;
+  if (lab.greedy(world).success) greedySuccess++;
 }
+console.log({ trials: 250, reachable, greedySuccess, coincident });
 console.log('PASS: fixed scenarios, invalid world, same start/goal, valid routes, monotone greedy movement, deterministic results, A* vs BFS on 250 seeded random worlds.');
