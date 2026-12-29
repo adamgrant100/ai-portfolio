@@ -57,3 +57,13 @@ Agent tests compare A* with breadth-first search across 250 seeded worlds and ve
 
 
 The original Python script is unchanged. The eight follow-up checks include known limitations. The additional WEKA error breakdown and ANOVA effect size are calculations from recorded outputs. The 250-grid navigation comparison uses the fixed seed in the test script.
+
+## Design and typography
+
+The illustrated cover and module pages use original parametric surface drawings.
+The canvas renderer in plates.js draws the four studies locally. The cover arrows
+cycle through them without autoplay. No remote font or graphics service is needed.
+
+Archivo (The Archivo Project Authors) and IBM Plex Mono (IBM) are distributed
+locally as WOFF2 files under the SIL Open Font License 1.1. See
+archivo-LICENSE.txt and plex-LICENSE.txt for their respective notices.
